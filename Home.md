@@ -1,1 +1,1 @@
-Добро пожаловать в rails wiki!![ER-диаграмма](https://app.diagrams.net/#Hbursachelio%2Ftest-guru%2Fex_4%2FДиаграмма%20без%20названия.drawio)
+Добро пожаловать в rails wiki!![ER-диаграмма](https://github.com/bursachelio/test-guru/blob/2f6be5135f5cc695c8dba3809859dfe80caa4b44/ER%20-%20%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0.drawio.png)
